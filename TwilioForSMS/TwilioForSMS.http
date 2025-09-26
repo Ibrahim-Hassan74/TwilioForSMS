@@ -1,0 +1,6 @@
+@TwilioForSMS_HostAddress = http://localhost:5194
+
+GET {{TwilioForSMS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

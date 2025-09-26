@@ -1,0 +1,9 @@
+﻿namespace TwilioForSMS.Model
+{
+    public class TwilioSettings
+    {
+        public string AccountSid { get; set; }
+        public string AuthToken { get; set; }
+        public string Sender { get; set; }
+    }
+}
